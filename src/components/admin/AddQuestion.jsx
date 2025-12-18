@@ -37,6 +37,7 @@ export default function AddQuestion() {
     e.preventDefault();
     setMessage("");
     setIsSuccess(false);
+    
 
     try {
       const response = await fetch("https://csit-backend-production.up.railway.app/api/addQuestion", {
