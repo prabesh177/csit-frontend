@@ -22,9 +22,9 @@ export default function Footer() {
             href="mailto:support@csitpreppro.com"
             className="hover:text-white transition duration-200 tracking-wide"
           >
-            support@csitpreppro.com
+            prabeshpokhrel2004@gmail.com
           </a>
-          <p className="mt-1 text-lg tracking-wide">Contact No: +977 984502942</p>
+          <p className="mt-1 text-lg tracking-wide">Contact No: +977 9845029422</p>
         </div>
 
         <div className="flex justify-center space-x-6 mt-4">
@@ -38,7 +38,7 @@ export default function Footer() {
             <FaFacebook className="w-6 h-6" />
           </a>
           <a
-            href="https://www.instagram.com/"
+            href="https://www.instagram.com/pr_pokhrel?igsh=MWx4OHVkNzZjaXJzbQ=="
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-400 hover:text-white transition duration-200"
@@ -47,7 +47,8 @@ export default function Footer() {
             <FaInstagram className="w-6 h-6" />
           </a>
           <a
-            href="https://www.linkedin.com/company/"
+            href="https://www.linkedin.com/in/prabesh-pokhrel-09b6b42b5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+            "
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-400 hover:text-white transition duration-200"
